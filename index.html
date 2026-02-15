@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Snake Water Gun Ultimate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>⚔️ Snake Water Gun Battle Arena ⚔️</h1>
+
+<div class="arena">
+    <canvas id="gameCanvas"></canvas>
+
+    <div class="health">
+        <div>
+            <h3>Player</h3>
+            <div class="bar">
+                <div id="playerHP" class="hp"></div>
+            </div>
+        </div>
+
+        <div>
+            <h3>Computer</h3>
+            <div class="bar">
+                <div id="compHP" class="hp red"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button onclick="play(0)">🐍 Snake</button>
+        <button onclick="play(1)">💧 Water</button>
+        <button onclick="play(2)">🔫 Gun</button>
+    </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
