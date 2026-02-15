@@ -6,9 +6,10 @@ body {
 }
 
 canvas {
-    background: url("https://i.imgur.com/3e7J6GZ.jpg");
-    background-size: cover;
-    border: 3px solid white;
+background: url("arena.jpg");
+background-size: cover;
+background-position: center;
+border: 3px solid white;
 }
 
 .health {
@@ -38,3 +39,4 @@ button {
     margin: 10px;
     font-size: 18px;
 }
+
